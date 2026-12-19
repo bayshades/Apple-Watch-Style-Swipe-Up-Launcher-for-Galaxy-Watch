@@ -37,7 +37,7 @@ class LauncherSettingsFragment : PreferenceFragment() {
 
         /* Set an OnPreferenceClickListener to the feedback preference */
         feedbackPreference?.onPreferenceClickListener = Preference.OnPreferenceClickListener {
-            val url = "https://github.com/bayshades/galaxy-watch-apple-watch-style-menu/issues"
+            val url = "https://github.com/bayshades/Apple-Watch-Style-Swipe-Up-Launcher-for-Galaxy-Watch/issues"
             val intent = Intent(Intent.ACTION_VIEW)
             intent.data = Uri.parse(url)
             intent.addCategory(Intent.CATEGORY_BROWSABLE)

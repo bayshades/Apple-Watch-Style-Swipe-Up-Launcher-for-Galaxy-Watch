@@ -2,7 +2,7 @@
 
 **Swipe up from the bottom of your watch face to open a honeycomb app grid. Swipe right from the left edge to go back.** Keep your current watch face and leave the hardware buttons free for other shortcuts.
 
-[**Download the Wear OS preview APK**](https://github.com/bayshades/galaxy-watch-apple-watch-style-menu/raw/refs/heads/main/downloads/Flattery-Smooth-0.0.13-preview.apk) · [SHA-256](downloads/SHA256SUMS) · [Setup](#setup) · [Report an issue](https://github.com/bayshades/galaxy-watch-apple-watch-style-menu/issues)
+[**Download the Wear OS preview APK**](https://github.com/bayshades/Apple-Watch-Style-Swipe-Up-Launcher-for-Galaxy-Watch/raw/refs/heads/main/downloads/Flattery-Smooth-0.0.13-preview.apk) · [SHA-256](downloads/SHA256SUMS) · [Setup](#setup) · [Report an issue](https://github.com/bayshades/Apple-Watch-Style-Swipe-Up-Launcher-for-Galaxy-Watch/issues)
 
 ![Gesture guide. Start on the small bar at the bottom center of the dial to open Flattery. Pull right from the far left of the grid to close it.](docs/gestures.svg)
 
@@ -28,7 +28,7 @@ An opening animation showed consecutive frames about 16.6 ms apart on that watch
 
 ## Setup
 
-1. Download the [preview APK](https://github.com/bayshades/galaxy-watch-apple-watch-style-menu/raw/refs/heads/main/downloads/Flattery-Smooth-0.0.13-preview.apk) and check its [SHA-256 digest](downloads/SHA256SUMS). This is a locally test-signed preview. Install it **on the watch**.
+1. Download the [preview APK](https://github.com/bayshades/Apple-Watch-Style-Swipe-Up-Launcher-for-Galaxy-Watch/raw/refs/heads/main/downloads/Flattery-Smooth-0.0.13-preview.apk) and check its [SHA-256 digest](downloads/SHA256SUMS). This is a locally test-signed preview. Install it **on the watch**.
 2. With ADB already paired and connected to your watch, run the following from the download directory. Replace `WATCH_SERIAL` with the watch entry shown by `adb devices`.
 
    ```sh
@@ -63,8 +63,8 @@ Android gives accessibility services powerful access. Review [DrawerService.kt](
 Use JDK 21, Android SDK Platform 34 and Build Tools 34.0.0. Set `ANDROID_HOME` or configure the SDK in Android Studio. The included wrapper uses Gradle 8.5.
 
 ```sh
-git clone https://github.com/bayshades/galaxy-watch-apple-watch-style-menu.git
-cd galaxy-watch-apple-watch-style-menu
+git clone https://github.com/bayshades/Apple-Watch-Style-Swipe-Up-Launcher-for-Galaxy-Watch.git
+cd Apple-Watch-Style-Swipe-Up-Launcher-for-Galaxy-Watch
 ./gradlew :app:assembleDebug
 ```
 
@@ -74,4 +74,4 @@ On Windows, use `gradlew.bat :app:assembleDebug`. The debug APK is written to `a
 
 Original launcher by [agronick and the Flattery contributors](https://github.com/agronick/Flattery/graphs/contributors). Gesture integration and rendering changes maintained here by [bayshades](https://github.com/bayshades). This community project is independent of Samsung, Google and Apple.
 
-For [bug reports](https://github.com/bayshades/galaxy-watch-apple-watch-style-menu/issues), include your watch model, Wear OS and One UI versions, whether the bar was visible and where the swipe started. Keep pairing codes, serial numbers and private notifications out of reports.
+For [bug reports](https://github.com/bayshades/Apple-Watch-Style-Swipe-Up-Launcher-for-Galaxy-Watch/issues), include your watch model, Wear OS and One UI versions, whether the bar was visible and where the swipe started. Keep pairing codes, serial numbers and private notifications out of reports.
