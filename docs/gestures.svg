@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 296" role="img" aria-labelledby="t d">
+  <title id="t">Flattery Smooth gestures</title>
+  <desc id="d">Swipe up from the bottom handle to open the grid. Drag right from the far left to return to your watch face.</desc>
+  <defs>
+    <g id="case">
+      <circle r="96" fill="#070a10" stroke="#3c485b" stroke-width="7"/>
+      <circle r="91" fill="none" stroke="#1e2735" stroke-width="2"/>
+    </g>
+    <g id="arrow" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0V-75m-14 14 14-14 14 14" stroke="#080c14" stroke-width="13" fill="none"/>
+      <path d="M0 0V-75m-14 14 14-14 14 14" stroke="#75f7cd" stroke-width="6" fill="none"/>
+      <circle r="8" fill="#75f7cd"/>
+    </g>
+  </defs>
+  <rect width="960" height="296" rx="22" fill="#111822"/>
+  <path d="M480 46V250" stroke="#344050"/>
+  <g font-family="system-ui, sans-serif" fill="#f7faff">
+    <g transform="translate(133 148)">
+      <use href="#case"/>
+      <circle r="78" fill="none" stroke="#465267" stroke-width="5" stroke-dasharray="2.04 38.8"/>
+      <path d="M-42-26 0 0 52-33" stroke="#ecf1fa" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <circle r="5" fill="#75f7cd"/>
+      <rect x="-21" y="79" width="42" height="5" rx="2.5" fill="white"/>
+      <use href="#arrow" y="69"/>
+    </g>
+    <g transform="translate(609 148)">
+      <use href="#case"/>
+      <g>
+        <circle cx="-36" cy="-62" r="13" fill="#f09170"/><circle cy="-62" r="15" fill="#87bfff"/><circle cx="36" cy="-62" r="13" fill="#e8c774"/>
+        <circle cx="-54" cy="-31" r="15" fill="#9d97f8"/><circle cx="-18" cy="-31" r="16" fill="#70dfbd"/><circle cx="18" cy="-31" r="16" fill="#ea8c9e"/><circle cx="54" cy="-31" r="15" fill="#75b9ed"/>
+        <circle cx="-72" r="13" fill="#82b8f3"/><circle cx="-36" r="16" fill="#fbaa61"/><circle r="16" fill="#8195f9"/><circle cx="36" r="16" fill="#86d8b6"/><circle cx="72" r="13" fill="#f18276"/>
+        <circle cx="-54" cy="31" r="15" fill="#a6d880"/><circle cx="-18" cy="31" r="16" fill="#738fe9"/><circle cx="18" cy="31" r="16" fill="#fab461"/><circle cx="54" cy="31" r="15" fill="#b791e6"/>
+        <circle cx="-36" cy="62" r="13" fill="#e2839a"/><circle cy="62" r="15" fill="#89d7bc"/><circle cx="36" cy="62" r="13" fill="#81a8e7"/>
+      </g>
+      <use href="#arrow" transform="translate(-85 0) rotate(90)"/>
+    </g>
+    <g font-size="14" font-weight="700" letter-spacing="2" fill="#75f7cd">
+      <text x="258" y="100">01 / OPEN</text><text x="734" y="100">02 / BACK</text>
+    </g>
+    <g font-size="28" font-weight="700"><text x="256" y="144">Swipe up</text><text x="732" y="144">Swipe right</text></g>
+    <g font-size="18" fill="#becada">
+      <text x="258" y="178">Start on the bar</text><text x="258" y="203">at the bottom.</text>
+      <text x="734" y="178">Start at the far</text><text x="734" y="203">left of the grid.</text>
+    </g>
+  </g>
+</svg>

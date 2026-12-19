@@ -1,0 +1,4 @@
+<resources>
+    <string name="drawer_label">Flattery Smooth • Yukarı kaydır</string>
+    <string name="drawer_description">Samsung kadranını ve uygulama menüsünü erişilebilirlik olaylarından tanır. Flattery Smooth’u açmak için alttaki çubuktan yukarı kaydırın. Samsung menüsü önce açılırsa hizmet onu kapatıp Flattery’yi açar. Standart harekete dönmek için hizmeti kapatın.</string>
+</resources>

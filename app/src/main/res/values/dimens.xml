@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="app_size">28</dimen>
+    <dimen name="margin">1</dimen>
+</resources>
